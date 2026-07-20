@@ -1,0 +1,38 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Cursor / IDE
+.cursor/
+.vscode/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+.env
+.python-version
+
+# Model weights / large binaries (not shipped with the package)
+*.pt
+*.pth
+*.onnx
+*.ckpt
+
+# Local outputs / caches
+*.mp4
+*.MOV
+*.avi
+*.mkv
+results/
+outputs/
+*.log

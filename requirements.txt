@@ -1,0 +1,7 @@
+# 单目网球 3D 重建 — Python 依赖
+# 安装: pip install -r requirements.txt
+numpy
+scipy
+opencv-python
+matplotlib
+ultralytics          # YOLO 球场关键点检测(标定第 0 步), 会自动带上 torch
